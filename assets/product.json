@@ -1,0 +1,61 @@
+[
+    {
+        "id": 1,
+        "name":"Double Cheese Burger",
+        "price":"$200",
+        "image":"assets/IMG/Food Delivery Website Images/burger.png"
+
+    },
+     {
+        "id": 2,
+        "name":"Fried Chaap",
+        "price":"$150",
+        "image":"assets/IMG/Food Delivery Website Images/fried-chicken.png"
+
+    },
+
+     {
+        "id": 3,
+        "name":"Sandwich",
+        "price":"$300",
+        "image":"assets/IMG/Food Delivery Website Images/sandwich.png"
+
+    },
+     {
+        "id": 4,
+        "name":"Spaghetti",
+        "price":"$400",
+        "image":"assets/IMG/Food Delivery Website Images/spaghetti.png"
+
+    },
+     {
+        "id": 5,
+        "name":"Spring",
+        "price":"$150",
+        "image":"assets/IMG/Food Delivery Website Images/spring-roll.png"
+
+    },
+     {
+        "id": 6,
+        "name":"Spring-roll",
+        "price":"$150",
+        "image":"assets/IMG/Food Delivery Website Images/chicken-roll.png"
+
+    },
+     {
+        "id": 7,
+        "name":"lasagna.png",
+        "price":"$150",
+        "image":"assets/IMG/Food Delivery Website Images/lasagna.png"
+
+    },
+     {
+        "id": 8,
+        "name":"Pizza",
+        "price":"$550",
+        "image":"assets/IMG/Food Delivery Website Images/pizza.png"
+
+    }
+
+
+]
